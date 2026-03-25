@@ -1,0 +1,53 @@
+﻿Which header file is used for printf()?|stdio.h|conio.h|string.h|math.h|A
+Which data type is used for integers?|int|float|char|double|A
+Which symbol is used for address operator?|&|*|#|@|A
+Which operator is used for multiplication?|*|x|%|#|A
+Which function is used to take input?|scanf()|printf()|gets()|puts()|A
+Which keyword is used to define a constant?|const|define|static|final|A
+Which loop runs at least once?|do-while|for|while|none|A
+Which symbol ends a statement?|;|.|:|,|A
+Which function is used to generate random numbers?|rand()|random()|gen()|num()|A
+Which data type stores decimal values?|float|int|char|long|A
+Which operator is used for division?|/|%|*|#|A
+Which keyword is used for decision making?|if|loop|goto|switch|A
+Which function prints output?|printf()|scanf()|gets()|input()|A
+Which symbol is used for logical AND?|&&|&|||!|A
+Which loop is best for fixed iterations?|for|while|do-while|none|A
+Which header is used for string functions?|string.h|stdio.h|math.h|ctype.h|A
+Which function calculates string length?|strlen()|length()|strcount()|size()|A
+Which operator is used for modulus?|%|/|*|+|A
+Which keyword is used to exit loop?|break|exit|stop|return|A
+Which function clears screen?|clrscr()|clear()|cls()|reset()|A
+Which symbol is used for pointer?|*|&|#|@|A
+Which function copies string?|strcpy()|copy()|strcopy()|move()|A
+Which keyword defines structure?|struct|class|object|define|A
+Which header file is used for math functions?|math.h|stdio.h|string.h|ctype.h|A
+Which function is used to find square root?|sqrt()|root()|pow()|square()|A
+Which function is used to convert lowercase to uppercase?|toupper()|tolower()|upper()|convert()|A
+Which function is used to convert uppercase to lowercase?|tolower()|toupper()|lower()|convert()|A
+Which keyword is used to define a function?|void|func|define|main|A
+Which operator is used for equality check?|==|=|!=|<>|A
+Which operator is used for NOT equal?|!=|==|=|<>|A
+Which symbol is used for single-line comments?|//|/|#|--|A
+Which symbol is used for multi-line comments?|/ */|//|#|--|A
+Which function is used to compare strings?|strcmp()|strcpy()|strlen()|compare()|A
+Which keyword is used for looping?|for|if|break|exit|A
+Which keyword is used to return value from function?|return|break|exit|stop|A
+Which data type is used for single character?|char|int|float|double|A
+Which function is used to read a character?|getchar()|scanf()|input()|read()|A
+Which function writes a character?|putchar()|printf()|write()|output()|A
+Which header file is used for character functions?|ctype.h|stdio.h|string.h|math.h|A
+Which operator is used for increment?|++|--|+|+=|A
+Which operator is used for decrement?|--|++|-|-=|A
+Which keyword is used for switch case?|switch|case|if|loop|A
+Which keyword is used inside switch?|case|if|loop|break|A
+Which function is used to allocate memory?|malloc()|alloc()|new()|create()|A
+Which function is used to free memory?|free()|delete()|remove()|clear()|A
+Which header file is used for memory allocation?|stdlib.h|stdio.h|string.h|math.h|A
+Which operator is used for logical OR?||| &&|!|A
+Which function is used to open a file?|fopen()|open()|fileopen()|start()|A
+Which function is used to close a file?|fclose()|close()|end()|stop()|A
+Which function reads from file?|fscanf()|fprintf()|read()|scan()|A
+Which function writes to file?|fprintf()|fscanf()|write()|print()|A
+Which function reads character from file?|fgetc()|fputc()|getc()|read()|A
+Which function writes character to file?|fputc()|fgetc()|putc()|write()|A
